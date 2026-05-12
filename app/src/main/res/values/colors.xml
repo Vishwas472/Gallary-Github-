@@ -1,0 +1,15 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="hoverColour">#3D7EFF</color>
+
+    <color name="black_1">#131415</color>
+    <color name="blue_1">#00BFEEFF</color>
+    <color name="blue_2">#B4DFFD</color>
+    <color name="black_60">#99000000</color>
+    <color name="black_40">#66000000</color>
+    <color name="black_70">#B2000000</color>
+    <color name="txt_light_60">#99406099</color>
+    <color name="Yellow">#FFD60A</color>
+</resources>

@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/rootFilterItem"
+    android:layout_width="90dp"
+    android:layout_height="110dp"
+    android:layout_marginHorizontal="8dp"
+    android:layout_marginVertical="4dp"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:padding="5dp">
+
+    <FrameLayout
+        android:id="@+id/filterPreviewContainer"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:layout_margin="1dp"
+        android:background="@drawable/bg_filter_preview_normal"
+  >
+
+        <ImageView
+            android:id="@+id/imgFilterPreview"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:scaleType="centerCrop"
+             />
+
+    </FrameLayout>
+
+</LinearLayout>

@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.facebook.shimmer.ShimmerFrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/shimmerView"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    app:shimmer_auto_start="true"
+    app:shimmer_base_alpha="0.7"
+    app:shimmer_highlight_alpha="0.8">
+
+    <GridLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:columnCount="4"
+        android:padding="8dp">
+
+        <!-- Repeated Items for Shimmer -->
+        <include layout="@layout/shimmer_item" />
+        <include layout="@layout/shimmer_item" />
+        <include layout="@layout/shimmer_item" />
+        <include layout="@layout/shimmer_item" />
+        
+        <include layout="@layout/shimmer_item" />
+        <include layout="@layout/shimmer_item" />
+        <include layout="@layout/shimmer_item" />
+        <include layout="@layout/shimmer_item" />
+
+        <include layout="@layout/shimmer_item" />
+        <include layout="@layout/shimmer_item" />
+        <include layout="@layout/shimmer_item" />
+        <include layout="@layout/shimmer_item" />
+
+        <include layout="@layout/shimmer_item" />
+        <include layout="@layout/shimmer_item" />
+        <include layout="@layout/shimmer_item" />
+        <include layout="@layout/shimmer_item" />
+
+    </GridLayout>
+
+</com.facebook.shimmer.ShimmerFrameLayout>
